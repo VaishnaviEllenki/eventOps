@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KITS Singapur Event Portal - EventOps</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons via FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-calendar-check"></i> Event<span>Ops</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#hero" class="active">Home</a>
+                <a href="#events">Events</a>
+                <a href="#contact">Contact</a>
+                <a href="#events" class="btn-nav-register">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <h1 id="brand-title">KITS Singapur<br>Event Portal</h1>
+        <p>Manage. Organize. Celebrate Events Seamlessly. Discover upcoming college fests, technical battles, and
+            hackathons all in one modern platform.</p>
+        <div class="cta-buttons">
+            <a href="#events" class="btn-primary">Browse Events</a>
+            <a href="admin/login.php" class="btn-outline">Admin Access</a>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section" id="events">
+        <h2 class="section-title">Upcoming Events</h2>
+
+        <!-- Events Container -- Will be populated via JS -->
+        <div class="events-container" id="events-container">
+            <div class="loader-container">
+                <div class="loader"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="logo" style="color: white; justify-content: center;">
+                <i class="fa-solid fa-calendar-check" style="color: var(--primary-light);"></i> Event<span>Ops</span>
+            </div>
+            <p style="color: #94a3b8; max-width: 400px;">
+                Empowering students at KITS Singapur to showcase their skills, connect with peers, and make the most out
+                of their college life.
+            </p>
+            <div class="footer-links">
+                <a href="mailto:contact@kitssingapur.edu"><i class="fa-solid fa-envelope"></i>
+                    contact@kitssingapur.edu</a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 KITS Singapur Event Portal. Built by a 3rd year AIML engineeering student for academic &
+            placement purposes.
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

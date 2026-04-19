@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: event-deployment
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: event-app
+
+  template:
+    metadata:
+      labels:
+        app: event-app   # ✅ fixed (apps → app)
+
+    spec:
+      containers:
+        - name: nginx-container
+          image: nginx:alpine
+          ports:
+            - containerPort: 80
